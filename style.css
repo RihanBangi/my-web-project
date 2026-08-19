@@ -10,3 +10,10 @@ body {
   color: #333;
   background-color: #f8f9fa;
 }
+.footer {
+  display: flex;
+  justify-content: center;
+  padding: 2rem 5%;
+  background-color: #1a1a2e;
+  color: #a0a0a0;
+}

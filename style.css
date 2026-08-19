@@ -10,28 +10,7 @@ body {
   color: #333;
   background-color: #f8f9fa;
 }
-.navbar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 1.2rem 5%;
-  background-color: #1a1a2e;
-  color: #ffffff;
-}
-.logo { font-size: 1.5rem; font-weight: bold; letter-spacing: 1px; }
-.nav-links { display: flex; list-style: none; gap: 1.5rem; }
-.nav-links a { color: #ffffff; text-decoration: none; transition: color 0.3s; }
-.nav-links a:hover { color: #00adb5; }
-.hero {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  min-height: 70vh;
-  background: linear-gradient(135deg, #16213e, #0f3460);
-  color: #ffffff;
-  padding: 0 1rem;
-}
-.hero-content h1 { font-size: 2.8rem; margin-bottom: 1rem; }
-.hero-content p { font-size: 1.2rem; max-width: 600px; margin: 0 auto 2rem auto; color: #e2e2e2; }
-.btn { display: inline-block; padding: 0.8rem 1.8rem; background-color: #00adb5; color: #ffffff; text-decoration: none; border-radius: 5px; font-weight: bold; }
+.services { padding: 4rem 5%; text-align: center; }
+.services h2 { font-size: 2rem; margin-bottom: 2.5rem; color: #1a1a2e; }
+.services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; }
+.card { background: #ffffff; padding: 2rem; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }

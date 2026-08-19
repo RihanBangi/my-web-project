@@ -10,3 +10,16 @@ body {
   color: #333;
   background-color: #f8f9fa;
 }
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 70vh;
+  background: linear-gradient(135deg, #16213e, #0f3460);
+  color: #ffffff;
+  padding: 0 1rem;
+}
+.hero-content h1 { font-size: 2.8rem; margin-bottom: 1rem; }
+.hero-content p { font-size: 1.2rem; max-width: 600px; margin: 0 auto 2rem auto; color: #e2e2e2; }
+.btn { display: inline-block; padding: 0.8rem 1.8rem; background-color: #00adb5; color: #ffffff; text-decoration: none; border-radius: 5px; font-weight: bold; }
